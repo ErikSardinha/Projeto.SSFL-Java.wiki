@@ -1,2 +1,2 @@
 ### Diagrama de Classe
-![](Leilão SSL/ClassDiagram.jpg)
+![](gitub.com/ErikSardinha/projeto-programacao/Leilão SSL/ClassDiagram.jpg)
