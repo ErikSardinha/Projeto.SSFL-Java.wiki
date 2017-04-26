@@ -1,1 +1,2 @@
-## Versão 1.0
+### Diagrama de Classe
+![](ClassDiagram.jpg)
