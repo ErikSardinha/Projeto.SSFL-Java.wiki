@@ -1,2 +1,2 @@
 ### Diagrama de Classe
-![Imagem](projeto-programacao/Leilão SSL/ClassDiagram.jpg)
+![](projeto-programacao/Leilão SSL/ClassDiagram.jpg)
